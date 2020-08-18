@@ -1,5 +1,6 @@
 Welcome to the TerrariaReinforce wiki!  
 English Docs WIP..  
+插件依赖Vault和LanguageUtil.  
 
 腐竹部分：
  - [配置](https://github.com/illusMC/TerrariaReinforce/wiki/%E9%85%8D%E7%BD%AE)

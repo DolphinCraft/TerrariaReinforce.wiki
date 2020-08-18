@@ -8,6 +8,8 @@ English Docs WIP..
  - [价格偏移量](https://github.com/illusMC/TerrariaReinforce/wiki/%E4%BB%B7%E6%A0%BC%E5%81%8F%E7%A7%BB%E9%87%8F---Offsets)
  - [Mods文件夹](https://github.com/illusMC/TerrariaReinforce/wiki/Mods%E6%96%87%E4%BB%B6%E5%A4%B9)
 
+通过QQ群(443098623)或Github Issues联系我们。  
+
 开发者部分:  
  - [TypeJudge](https://github.com/illusMC/TerrariaReinforce/wiki/%E6%89%A9%E5%B1%95%E5%BC%80%E5%8F%91---TypeJudge)
  - [Util,Reinforce,Session](https://github.com/illusMC/TerrariaReinforce/wiki/%E6%89%A9%E5%B1%95%E5%BC%80%E5%8F%91---PriceUtil,ArmorUtil,Reinforce,Session)

@@ -1,1 +1,11 @@
-Welcome to the TerrariaReinforce wiki!
+Welcome to the TerrariaReinforce wiki!  
+English Docs WIP..  
+
+腐竹部分：
+ - [配置](https://github.com/illusMC/TerrariaReinforce/wiki/%E9%85%8D%E7%BD%AE)
+ - [修饰语](https://github.com/illusMC/TerrariaReinforce/wiki/%E4%BF%AE%E9%A5%B0%E8%AF%AD---Modifiers)
+ - [价格偏移量](https://github.com/illusMC/TerrariaReinforce/wiki/%E4%BB%B7%E6%A0%BC%E5%81%8F%E7%A7%BB%E9%87%8F---Offsets)
+ - [Mods文件夹] (https://github.com/illusMC/TerrariaReinforce/wiki/Mods%E6%96%87%E4%BB%B6%E5%A4%B9)
+
+开发者部分:  
+WIP

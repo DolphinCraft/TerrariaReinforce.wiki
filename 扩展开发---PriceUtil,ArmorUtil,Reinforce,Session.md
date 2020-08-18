@@ -17,8 +17,8 @@ public enum ArmorType {
 插件的主类，通过`Reinforce.getInst()`获取。
 `public void registerTypeJudge(TypeJudge judge)` 注册判断器  
 `public boolean isValidItem(ItemStack itemStack)` 判定这个物品是否被TerrRein修改  
-`public ItemStack applyModifier(ItemStack itemStack, Modifier mod)` 给物品添加Modifier。**数量自己检查**  
-`public ItemStack randModifier(ItemStack item)` 给物品添加随机修饰语  
+`public ItemStack applyModifier(ItemStack itemStack, Modifier mod,Player itemOwner)` 给物品添加Modifier。**数量自己检查**  
+`public ItemStack randModifier(ItemStack item,Player itemOwner)` 给物品添加随机修饰语  
 `public ItemStack resetModifier(ItemStack item)` 重置物品的修饰语  
 `public ScriptEngine getScriptEngine()` 获取JavaScriptEngine，算数用
 

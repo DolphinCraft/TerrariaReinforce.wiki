@@ -5,7 +5,7 @@
   "displayName": "&d&l虚幻&r",
   "probability": 15,
   "compensatable": false,
-  "permission": "perm_to_use"
+  "permission": "perm_to_use",
   "armorType": "RANGED",
   "price": 209.85,
   "lores": [

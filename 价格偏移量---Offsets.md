@@ -13,7 +13,7 @@
 `regex` 是用于匹配物品枚举的正则表达式。枚举列表: [1.12以及以下](http://docs.zoyn.top/bukkitapi/1.12.2/org/bukkit/Material.html) [1.13以及以上](https://bukkit.windit.net/javadoc/org/bukkit/Material.html)  
 `price` 枚举对应的价格。  
 需要注意的是，`%mat`在搜索的时候只匹配一次（最前面那个作为价格）。  
-enchOffsets和MatOffsets差不多，但它可以匹配多次
+~~enchOffsets和MatOffsets差不多，但它可以匹配多次~~ 开启`judgeOnceForMaterial`后可以让 MatOffsets 也匹配多次
 实例(enchOffsets):
 ```json
 {

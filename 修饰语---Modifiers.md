@@ -5,7 +5,7 @@
   "displayName": "&d&l虚幻&r",
   "probability": 15,
   "permission": "perm_to_use",
-  "armorType": "RANGED",
+  "armorType": ["RANGED"],
   "price": 209.85,
   "lores": [
     "伤害: +15%",
@@ -21,6 +21,6 @@
 `probability` 概率，TerrRein取值区间在1~100内（包含1,100）     
 ~~`compensatable` 可用于补偿，当玩家第一轮抽修饰语全部不中的时候从可补偿的修饰语里面抽取，如果没有还抽到会随便给一个。~~   
 `permission` 是匹配到修饰语所需要的权限，留空为无。     
-`armorType` 枚举，装备类型。`MELEE` 近战 `RANGED` 远程 `TRIDENT` 三叉戟 `ARMOR` 护身用的装备  
+`armorType` 支持的装备类型列表。`MELEE` 近战 `RANGED` 远程 `TRIDENT` 三叉戟 `ARMOR` 护身用的装备，使用 `ANY` 表示任意物品。  
 `price` 用于**再次锻造时的**价格计算。Terraria机制是原修饰语越好，第二次锻造的价格越高。对应`%orig`  
 `lores` 物品需要带有的lore属性，用于和`ItemLoreStats`，`AttributesPlus`等插件对接。  

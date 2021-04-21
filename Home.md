@@ -1,5 +1,5 @@
 Welcome to the TerrariaReinforce wiki!  
-English Docs WIP..  
+My English sucks)English Docs WIP..  
 插件依赖Vault和LanguageUtil.  
 
 腐竹部分：

@@ -9,7 +9,7 @@ My English sucks)English Docs WIP..
  - [Mods文件夹](https://github.com/illusMC/TerrariaReinforce/wiki/Mods%E6%96%87%E4%BB%B6%E5%A4%B9)
  - [折扣卡](https://github.com/illusMC/TerrariaReinforce/wiki/%E6%8A%98%E6%89%A3%E5%8D%A1-Discount-Card)
 
-通过QQ群(443098623)或Github Issues联系我们。  
+通过Github Issues联系我们。  
 
 开发者部分:  
  - [TypeJudge](https://github.com/illusMC/TerrariaReinforce/wiki/%E6%89%A9%E5%B1%95%E5%BC%80%E5%8F%91---TypeJudge)
